@@ -1,5 +1,4 @@
-Production deploy plan (Azure or AWS):
-
+Assume a production environment using a cloud platform like Azure or AWS. Briefly describe the steps you would take to deploy this service, including how you would manage configuration and secrets.
 Containerize the app with the provided Dockerfile; build the image.
 
 Push the image to a registry (Azure Container Registry or AWS ECR).
